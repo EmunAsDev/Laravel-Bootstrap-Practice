@@ -13,3 +13,7 @@ Route::get('/test', function () {
 Route::get('/modals', function () {
     return view('pages.modals');
 });
+
+Route::get('/inputs', function () {
+    return view('pages.inputs');
+});
