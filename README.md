@@ -39,7 +39,7 @@ Set up the local environment and SQLite database:
 
 ```bash
 cp .env.example .env
- touch database/database.sqlite
+touch database/database.sqlite
 php artisan key:generate
 php artisan migrate
 ```
